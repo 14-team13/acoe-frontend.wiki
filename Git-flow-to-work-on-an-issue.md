@@ -8,10 +8,11 @@
 
 ### 1. master
     - 최종 테스트 이후 배포 버전
+    - commit msg에 resolve: #? / resolved: #? 등 입력하고, main으로 merge 되면  자동으로 issue가 닫힙니다 :)
 
 ### 2. develop
 
-    -feature branch에서 pr한 코드를 모으는 branch
+    - feature branch에서 pr한 코드를 모으는 branch
 
 ### 3. feature
     - 기능별로 코드 추가 삭제하는 branch
@@ -66,7 +67,6 @@
 ### 11. merge(pr한 사람이 merge)
 
 ### 12. deploy 하는 경우 main으로 pr
-    commit msg에 resolve: #? / resolved: #? 등 입력하고, main으로 merge 되면  자동으로 issue가 닫힙니다 :)
 
 
 ---
