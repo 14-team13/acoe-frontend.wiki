@@ -67,9 +67,9 @@
 
 ### 12. deploy 하는 경우 main으로 pr 
 
+---
 
-
-# 로컬에서 삭제한 브랜치 정리
+# 브랜치 정리
 
 ```
 git fetch --all --prune
