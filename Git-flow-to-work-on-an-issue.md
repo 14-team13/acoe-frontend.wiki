@@ -65,7 +65,9 @@
 
 ### 11. merge(pr한 사람이 merge)
 
-### 12. deploy 하는 경우 main으로 pr 
+### 12. deploy 하는 경우 main으로 pr
+    commit msg에 resolve: #? / resolved: #? 등 입력하고, main으로 merge 되면  자동으로 issue가 닫힙니다 :)
+
 
 ---
 
