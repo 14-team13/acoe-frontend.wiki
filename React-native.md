@@ -9,3 +9,9 @@
 
 
 3. 앱 -> 웹으로 연결해야 자동으로 로그인 연결되게 필요  
+(1) 다른 앱 테스트? 
+- kakao, google을 이용해서 webview로 들어가 로그인을 해보니 로그인 가능, 상태 유지
+
+(2) 계획? 
+- 웹앱과 마찬가지로 redirect -> react /login으로 redirect 
+- recoil 상태 정보(local storage정보)가 없으면? -> react /login으로 redirect 
