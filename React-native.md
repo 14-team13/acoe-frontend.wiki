@@ -4,6 +4,7 @@
 
 
 2. acoe.vercel.app 연결완료 
-<img width="386" alt="image" src="https://user-images.githubusercontent.com/53921789/226150878-d0920895-0ac6-4968-ab1d-b7e2cb153c42.png">
+<img width="386" alt="image" src="https://user-images.githubusercontent.com/53921789/226150878-d0920895-0ac6-4968-ab1d-b7e2cb153c42.png"><img width="337" alt="image" src="https://user-images.githubusercontent.com/53921789/226151530-122efdaa-5316-42f0-9bda-05aec079c5a0.png">
+
 
 3. 앱 -> 웹으로 연결해야 자동으로 로그인 연결되게 필요  
